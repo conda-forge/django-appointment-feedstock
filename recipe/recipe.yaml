@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: django-appointment
-  version: "3.15.0"
+  version: "3.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/django_appointment-${{ version }}.tar.gz
-  sha256: 7170e05658dbef6923469ff9f0c940497b54567e5e41a456ec0156c3e051f6b7
+  sha256: 291e13884a54d1ec4b306d1f9367ec954b4a884529a6b60e1ae7ef4bebf35668
 
 build:
   number: 0
